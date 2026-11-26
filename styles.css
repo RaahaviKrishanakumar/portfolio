@@ -811,6 +811,16 @@ body.dark-mode .devicon-github-original {
     font-size: 0.8rem;
 }
 
+.project-content .project-meta {
+    font-size: 0.85rem;
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
 .btn-project {
     display: inline-block;
     padding: 8px 20px;

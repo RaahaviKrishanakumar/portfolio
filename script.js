@@ -85,7 +85,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
 // Typing Effect for Hero Title
 const typeText = document.querySelector('.typed-text');
-const textArray = ['Student', 'Data Science Undergraduate', 'ML Developer', 'Full-Stack Developer', 'Mobile App Developer'];
+const textArray = ['Data Science Undergraduate', 'Machine Learning Developer', 'Full-Stack Developer'];
 let textIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
